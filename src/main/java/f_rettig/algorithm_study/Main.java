@@ -8,6 +8,9 @@
  * Java 22
  */
 
+package f_rettig.algorithm_study;
+
+import f_rettig.algorithm_study.benchmark.BenchmarkReader;
 import javafx.application.Application;
 import javafx.stage.Stage;
 import javafx.stage.FileChooser;

@@ -7,6 +7,8 @@
  * Java 22
  */
 
+package f_rettig.algorithm_study.exceptions;
+
 public class UnsortedException extends Exception {
 	
 	private static final long serialVersionUID = 7165880263733301424L;

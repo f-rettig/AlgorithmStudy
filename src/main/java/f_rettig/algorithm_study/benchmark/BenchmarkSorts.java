@@ -9,6 +9,8 @@
  * Java 22
  */
 
+package f_rettig.algorithm_study.benchmark;
+
 import java.io.BufferedWriter;
 import java.io.FileWriter;
 import java.io.IOException;
@@ -17,6 +19,10 @@ import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Random;
+import f_rettig.algorithm_study.sorts.AbstractSort;
+import f_rettig.algorithm_study.sorts.BubbleSort;
+import f_rettig.algorithm_study.sorts.ShellSort;
+import f_rettig.algorithm_study.exceptions.UnsortedException;
 
 public class BenchmarkSorts {
 	static ArrayList<int[]> arrays = new ArrayList<>();

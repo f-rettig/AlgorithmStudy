@@ -10,6 +10,9 @@
  * Java 22
  */
 
+package f_rettig.algorithm_study.sorts;
+import f_rettig.algorithm_study.exceptions.UnsortedException;
+
 public abstract class AbstractSort {
 	private int count;
 	private long startTime, endTime;

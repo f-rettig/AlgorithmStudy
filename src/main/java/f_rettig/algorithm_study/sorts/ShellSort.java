@@ -9,6 +9,9 @@
  * Java 22
  */
 
+package f_rettig.algorithm_study.sorts;
+import f_rettig.algorithm_study.exceptions.UnsortedException;
+
 public class ShellSort extends AbstractSort {
 
 	@Override

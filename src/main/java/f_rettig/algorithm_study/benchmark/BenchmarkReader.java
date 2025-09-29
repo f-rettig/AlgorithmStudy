@@ -10,6 +10,8 @@
  * Java 22
  */
 
+package f_rettig.algorithm_study.benchmark;
+
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 
